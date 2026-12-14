@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-11-25",
+ "generated": "2026-12-14",
  "region": "Southern California",
  "license": "CC BY 4.0, Okay Open Mics",
  "about": "Recurring open mics with music slots. Times change: check the source before you go.",
@@ -184,7 +184,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "10:00 PM",
     "end_time": null,
@@ -198,7 +198,7 @@
     "website": "http://www.proofbar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -229,7 +229,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -243,7 +243,7 @@
     "website": "http://www.tnofullerton.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -274,7 +274,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -288,7 +288,7 @@
     "website": "https://www.downeybrewingcompany.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -319,7 +319,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -333,7 +333,7 @@
     "website": "http://pauhausgallery.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -364,7 +364,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -378,7 +378,7 @@
     "website": "http://www.barneysbeanery.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -409,7 +409,7 @@
     "day": "FR",
     "schedule_text": "Every other Friday",
     "schedule_rule": "biweekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "5:00 PM",
     "end_time": null,
@@ -423,7 +423,7 @@
     "website": "https://www.partakecollective.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -454,7 +454,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "6:00 PM",
     "end_time": null,
@@ -468,7 +468,7 @@
     "website": "http://www.lestats.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -499,7 +499,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "5:30 PM",
     "end_time": null,
@@ -513,7 +513,7 @@
     "website": "http://www.atspacebar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -544,7 +544,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -558,7 +558,7 @@
     "website": "http://www.wrigleycoffee.org/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -589,7 +589,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "6:00 PM",
     "end_time": null,
@@ -603,7 +603,7 @@
     "website": "https://www.yelp.com/biz/iptche-los-angeles",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -634,7 +634,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -648,7 +648,7 @@
     "website": "http://www.dreamcenter.org/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -679,7 +679,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -693,7 +693,7 @@
     "website": "http://happyrabbitbarandlounge.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -724,7 +724,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "6:00 PM",
     "end_time": null,
@@ -738,7 +738,7 @@
     "website": "https://anaheim.houseofblues.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -774,7 +774,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "7:30 PM",
     "end_time": null,
@@ -788,7 +788,7 @@
     "website": "https://www.noblealeworks.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -819,7 +819,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "6:30 PM",
     "end_time": null,
@@ -833,7 +833,7 @@
     "website": "https://www.brewheim.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -909,7 +909,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "5:00 PM",
     "end_time": null,
@@ -923,7 +923,7 @@
     "website": "http://anaheim.net/library",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -954,7 +954,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "6:30 PM",
     "end_time": null,
@@ -968,7 +968,7 @@
     "website": "http://www.radiantbeer.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -999,7 +999,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "5:30 PM",
     "end_time": null,
@@ -1013,7 +1013,7 @@
     "website": "http://anaheim.net/903/Library-Locations",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1044,7 +1044,7 @@
     "day": "SA",
     "schedule_text": "Weekly, Saturdays",
     "schedule_rule": "weekly:SA",
-    "listed_date": "2026-11-07",
+    "listed_date": "2026-12-19",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1058,7 +1058,7 @@
     "website": "http://www.brewery-x.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1089,7 +1089,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -1103,7 +1103,7 @@
     "website": "http://www.republicofpie.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1134,7 +1134,7 @@
     "day": "SU",
     "schedule_text": "Weekly, Sundays",
     "schedule_rule": "weekly:SU",
-    "listed_date": "2026-11-08",
+    "listed_date": "2026-12-20",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -1148,7 +1148,7 @@
     "website": "http://www.blackrabbitrose.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1179,7 +1179,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -1193,7 +1193,7 @@
     "website": "http://www.blipsy-dotcom.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1224,7 +1224,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1238,7 +1238,7 @@
     "website": "http://www.storiesla.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1269,7 +1269,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1283,7 +1283,7 @@
     "website": "http://www.grandstarjazzclub.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1314,7 +1314,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -1328,7 +1328,7 @@
     "website": "https://yelp.com/biz/the-lexington-bar-los-angeles",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1359,7 +1359,7 @@
     "day": "SU",
     "schedule_text": "Weekly, Sundays",
     "schedule_rule": "weekly:SU",
-    "listed_date": "2026-11-08",
+    "listed_date": "2026-12-20",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -1373,7 +1373,7 @@
     "website": "http://lodgeroomhlp.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1404,7 +1404,7 @@
     "day": "SU",
     "schedule_text": "Weekly, Sundays",
     "schedule_rule": "weekly:SU",
-    "listed_date": "2026-11-08",
+    "listed_date": "2026-12-20",
     "signup_time": null,
     "start_time": "6:30 PM",
     "end_time": null,
@@ -1418,7 +1418,7 @@
     "website": "http://www.themintla.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1449,7 +1449,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -1463,7 +1463,7 @@
     "website": "http://akbarsilverlake.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1494,7 +1494,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -1508,7 +1508,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1539,7 +1539,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1553,7 +1553,7 @@
     "website": "https://yelp.com/biz/crawfords-los-angeles-2",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1584,7 +1584,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -1598,7 +1598,7 @@
     "website": "https://theecho.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1629,7 +1629,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -1643,7 +1643,7 @@
     "website": "https://www.facebook.com/Footsies/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1653,6 +1653,51 @@
      }
     ],
     "page": "los-angeles/footsies/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2066,
+     34.12148
+    ]
+   },
+   "properties": {
+    "id": "badslava-20137",
+    "name": "Open mic at Be Nice Have Fun",
+    "venue": "Be Nice Have Fun",
+    "address": "5011 York Blvd Los Angeles CA",
+    "city": "Los Angeles",
+    "county": "Los Angeles",
+    "day": "WE",
+    "schedule_text": "Wednesdays, dates vary",
+    "schedule_rule": "irregular",
+    "listed_date": "2026-12-16",
+    "signup_time": null,
+    "start_time": "8:00 PM",
+    "end_time": null,
+    "format": null,
+    "slot": null,
+    "backline": null,
+    "ages": "unknown",
+    "cost": "Paid",
+    "instagram": "https://www.instagram.com/shopbenicehavefun/",
+    "facebook": null,
+    "website": "http://shopbenicehavefun.com/",
+    "tier": "unconfirmed",
+    "checked_date": null,
+    "last_seen": "2026-12-14",
+    "times_vary": false,
+    "sources": [
+     {
+      "url": "https://badslava.com/details.php?id=20137",
+      "date": null,
+      "label": "badslava.com"
+     }
+    ],
+    "page": "los-angeles/be-nice-have-fun/"
    }
   },
   {
@@ -1674,7 +1719,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "7:30 PM",
     "end_time": null,
@@ -1688,7 +1733,7 @@
     "website": "http://www.universalbarandgrill.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1719,7 +1764,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1733,7 +1778,7 @@
     "website": "http://www.peabodysrocks.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1764,7 +1809,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1778,7 +1823,7 @@
     "website": "http://durtynellyscostamesa.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1809,7 +1854,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "6:00 PM",
     "end_time": null,
@@ -1823,7 +1868,7 @@
     "website": "https://www.meadiocritymead.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1854,7 +1899,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -1868,7 +1913,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1899,7 +1944,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1913,7 +1958,7 @@
     "website": "http://www.thebarreltavern.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1944,7 +1989,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -1958,7 +2003,7 @@
     "website": "http://theicehouse.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -1989,7 +2034,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -2003,7 +2048,7 @@
     "website": "http://kulakswoodshed.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2034,7 +2079,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -2048,7 +2093,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2079,7 +2124,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "10:00 PM",
     "end_time": null,
@@ -2093,7 +2138,7 @@
     "website": "http://northhollywooddiner.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2124,7 +2169,7 @@
     "day": "SA",
     "schedule_text": "Weekly, Saturdays",
     "schedule_rule": "weekly:SA",
-    "listed_date": "2026-11-07",
+    "listed_date": "2026-12-19",
     "signup_time": null,
     "start_time": "10:00 PM",
     "end_time": null,
@@ -2138,7 +2183,7 @@
     "website": "http://northhollywooddiner.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2169,7 +2214,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -2183,7 +2228,7 @@
     "website": "http://www.pourhouseoceanside.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2214,7 +2259,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -2228,7 +2273,7 @@
     "website": "http://www.theworldstage.org/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2259,7 +2304,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -2273,7 +2318,7 @@
     "website": "http://gaslamplongbeach.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2304,7 +2349,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -2318,7 +2363,7 @@
     "website": "http://santamonica.harvelles.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2349,7 +2394,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "6:30 PM",
     "end_time": null,
@@ -2363,7 +2408,7 @@
     "website": "http://kaffeemeister.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2394,7 +2439,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -2408,7 +2453,7 @@
     "website": "http://unurban.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2439,7 +2484,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -2453,7 +2498,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2484,7 +2529,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -2498,7 +2543,7 @@
     "website": "http://www.alexsbar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2529,7 +2574,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -2543,7 +2588,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2574,7 +2619,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -2588,7 +2633,7 @@
     "website": "http://www.thestachebar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2619,7 +2664,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "10:00 PM",
     "end_time": null,
@@ -2633,7 +2678,7 @@
     "website": "http://www.queseralb.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2664,7 +2709,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -2678,7 +2723,7 @@
     "website": "http://www.theordinarie.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2709,7 +2754,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "4:00 PM",
     "end_time": null,
@@ -2723,7 +2768,7 @@
     "website": "http://casademariarestaurant.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2799,7 +2844,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "6:30 PM",
     "end_time": null,
@@ -2813,7 +2858,7 @@
     "website": "https://www.ocmusicdance.org/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2844,7 +2889,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -2858,7 +2903,7 @@
     "website": "https://www.culverhotel.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2889,7 +2934,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -2903,7 +2948,7 @@
     "website": "http://www.bellyup.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2934,7 +2979,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -2948,7 +2993,7 @@
     "website": "https://www.foxriverside.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -2979,7 +3024,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -2993,7 +3038,7 @@
     "website": "http://www.thevirgil.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3024,7 +3069,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -3038,7 +3083,7 @@
     "website": "https://www.centerstreetanaheim.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3069,7 +3114,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -3083,7 +3128,7 @@
     "website": "http://www.theblinddonkey.com/pasadena",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3114,7 +3159,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3128,7 +3173,7 @@
     "website": "http://www.hotelcafe.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3159,7 +3204,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3173,7 +3218,7 @@
     "website": "http://churchillspub.us/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3204,7 +3249,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3213,12 +3258,12 @@
     "backline": null,
     "ages": "unknown",
     "cost": "Free",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/derwolfla/",
     "facebook": null,
     "website": "http://www.thederwolfpasadena.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3249,7 +3294,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3263,7 +3308,7 @@
     "website": "http://thelighthousecafe.net/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3294,7 +3339,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3308,7 +3353,7 @@
     "website": "http://www.culturebrewingco.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3339,7 +3384,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3353,7 +3398,7 @@
     "website": "http://www.theregalbar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3384,7 +3429,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -3398,7 +3443,7 @@
     "website": "http://www.tripsantamonica.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3429,7 +3474,7 @@
     "day": "SA",
     "schedule_text": "Weekly, Saturdays",
     "schedule_rule": "weekly:SA",
-    "listed_date": "2026-11-07",
+    "listed_date": "2026-12-19",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -3443,7 +3488,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3474,7 +3519,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "7:30 PM",
     "end_time": null,
@@ -3488,7 +3533,7 @@
     "website": "http://www.bogartscoffee.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3511,15 +3556,15 @@
    },
    "properties": {
     "id": "badslava-33326",
-    "name": "Open mic at Union Kitchen & Tap",
-    "venue": "Union Kitchen & Tap",
+    "name": "Open mic at Union Kitchen and Tap Encinitas",
+    "venue": "Union Kitchen and Tap Encinitas",
     "address": "1108 S Coast Hwy 101 Encinitas CA",
     "city": "Encinitas",
     "county": "San Diego",
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3533,7 +3578,7 @@
     "website": "https://localunion101.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3542,7 +3587,7 @@
       "label": "badslava.com"
      }
     ],
-    "page": "encinitas/union-kitchen-tap/"
+    "page": "encinitas/union-kitchen-and-tap/"
    }
   },
   {
@@ -3564,7 +3609,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3578,7 +3623,7 @@
     "website": "http://thecrestsportsbarandgrill.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3609,7 +3654,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3623,7 +3668,7 @@
     "website": "https://spaghettini.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3654,7 +3699,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3668,7 +3713,7 @@
     "website": "https://www.lakealicetradingco.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3704,7 +3749,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3718,7 +3763,7 @@
     "website": "http://www.thefifthoc.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3749,7 +3794,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3763,7 +3808,7 @@
     "website": "http://www.santeecoffeecorner.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3794,7 +3839,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3808,7 +3853,7 @@
     "website": "http://www.thewoodmanla.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3839,7 +3884,7 @@
     "day": "FR",
     "schedule_text": "Weekly, Fridays",
     "schedule_rule": "weekly:FR",
-    "listed_date": "2026-11-13",
+    "listed_date": "2026-12-18",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3853,7 +3898,7 @@
     "website": "http://www.santeecoffeecorner.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3884,7 +3929,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3898,7 +3943,7 @@
     "website": "https://saintrocke.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3929,7 +3974,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3943,7 +3988,7 @@
     "website": "https://rivierasupperclub.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -3974,7 +4019,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -3988,7 +4033,7 @@
     "website": "https://www.casagaminocentury.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4019,7 +4064,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4033,7 +4078,7 @@
     "website": "http://manhattanbar91910.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4064,7 +4109,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4078,7 +4123,7 @@
     "website": "http://theoakstavern.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4109,7 +4154,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4123,7 +4168,7 @@
     "website": "http://1019west.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4154,7 +4199,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4168,7 +4213,7 @@
     "website": "https://www.thehangoutrestaurant.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4199,7 +4244,7 @@
     "day": "SU",
     "schedule_text": "Weekly, Sundays",
     "schedule_rule": "weekly:SU",
-    "listed_date": "2026-11-08",
+    "listed_date": "2026-12-20",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4213,7 +4258,7 @@
     "website": "http://www.thevilladelsol.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4244,7 +4289,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4258,7 +4303,7 @@
     "website": "http://www.saloonencinitas.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4289,7 +4334,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4303,7 +4348,7 @@
     "website": "http://www.thesavoyentertainmentcenter.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4334,7 +4379,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4348,7 +4393,7 @@
     "website": "http://www.theexhibitionroom.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4379,7 +4424,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -4393,7 +4438,7 @@
     "website": "http://www.thecinemabar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4424,7 +4469,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4438,7 +4483,7 @@
     "website": "http://improv.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4469,7 +4514,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4483,7 +4528,7 @@
     "website": "https://www.labellas.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4514,7 +4559,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4528,7 +4573,7 @@
     "website": "http://www.redcarbrewery.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4551,15 +4596,15 @@
    },
    "properties": {
     "id": "badslava-37987",
-    "name": "Open mic at The Matador Cantina",
-    "venue": "The Matador Cantina",
+    "name": "Open mic at Madero 1899",
+    "venue": "Madero 1899",
     "address": "111 N Harbor Blvd Fullerton CA",
     "city": "Fullerton",
     "county": "Orange",
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4573,7 +4618,7 @@
     "website": "http://madero1899.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4587,7 +4632,7 @@
       "label": "badslava.com"
      }
     ],
-    "page": "fullerton/the-matador-cantina/"
+    "page": "fullerton/madero-1899/"
    }
   },
   {
@@ -4609,7 +4654,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4623,7 +4668,7 @@
     "website": "https://www.thelibrarycoffee.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4654,7 +4699,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4668,7 +4713,7 @@
     "website": "https://theepicloungedowney.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4699,7 +4744,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4713,7 +4758,7 @@
     "website": "http://www.thestachebar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4744,7 +4789,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4758,7 +4803,7 @@
     "website": "http://manhattanbar91910.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4789,7 +4834,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4803,7 +4848,7 @@
     "website": "http://www.thecomedyandmagicclub.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4834,7 +4879,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -4848,7 +4893,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4879,7 +4924,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -4893,7 +4938,7 @@
     "website": "http://greenwaycourttheatre.org/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -4969,7 +5014,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -4983,7 +5028,7 @@
     "website": "http://industrycafejazz.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5014,7 +5059,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -5028,7 +5073,7 @@
     "website": "http://www.dipiazzas.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5059,7 +5104,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -5073,7 +5118,7 @@
     "website": "https://www.thelibrarycoffee.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5104,7 +5149,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -5118,7 +5163,7 @@
     "website": "http://thefable.la/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5149,7 +5194,7 @@
     "day": "WE",
     "schedule_text": "Weekly, Wednesdays",
     "schedule_rule": "weekly:WE",
-    "listed_date": "2026-11-11",
+    "listed_date": "2026-12-16",
     "signup_time": null,
     "start_time": "4:30 PM",
     "end_time": null,
@@ -5163,7 +5208,7 @@
     "website": "http://www.lyrichyperion.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5194,7 +5239,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "9:00 PM",
     "end_time": null,
@@ -5208,7 +5253,7 @@
     "website": "http://www.1ststreetbar.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5239,7 +5284,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "6:00 PM",
     "end_time": null,
@@ -5253,7 +5298,7 @@
     "website": "http://aztecbrewery.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5284,7 +5329,7 @@
     "day": "SU",
     "schedule_text": "Every other Sunday",
     "schedule_rule": "biweekly:SU",
-    "listed_date": "2026-11-08",
+    "listed_date": "2026-12-20",
     "signup_time": null,
     "start_time": "3:00 PM",
     "end_time": null,
@@ -5298,7 +5343,7 @@
     "website": "http://www.birdrockcoffee.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5329,7 +5374,7 @@
     "day": "TH",
     "schedule_text": "Weekly, Thursdays",
     "schedule_rule": "weekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "6:00 PM",
     "end_time": null,
@@ -5343,7 +5388,7 @@
     "website": "http://www.thekettleon.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5374,7 +5419,7 @@
     "day": "TH",
     "schedule_text": "Every other Thursday",
     "schedule_rule": "biweekly:TH",
-    "listed_date": "2026-11-12",
+    "listed_date": "2026-12-17",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -5388,7 +5433,7 @@
     "website": "https://www.queenbeessd.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5398,6 +5443,51 @@
      }
     ],
     "page": "san-diego/queen-bees/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.05744,
+     32.76703
+    ]
+   },
+   "properties": {
+    "id": "badslava-68280",
+    "name": "Open mic at Barlando",
+    "venue": "Barlando",
+    "address": "6548 El Cajon Blvd San Diego CA",
+    "city": "San Diego",
+    "county": "San Diego",
+    "day": "TU",
+    "schedule_text": "Weekly, Tuesdays",
+    "schedule_rule": "weekly:TU",
+    "listed_date": "2026-12-15",
+    "signup_time": null,
+    "start_time": "8:00 PM",
+    "end_time": null,
+    "format": null,
+    "slot": null,
+    "backline": null,
+    "ages": "unknown",
+    "cost": "Free",
+    "instagram": null,
+    "facebook": null,
+    "website": "https://barlandobar.com/",
+    "tier": "unconfirmed",
+    "checked_date": null,
+    "last_seen": "2026-12-14",
+    "times_vary": false,
+    "sources": [
+     {
+      "url": "https://badslava.com/details.php?id=68280",
+      "date": null,
+      "label": "badslava.com"
+     }
+    ],
+    "page": "san-diego/barlando/"
    }
   },
   {
@@ -5419,7 +5509,7 @@
     "day": "MO",
     "schedule_text": "Weekly, Mondays",
     "schedule_rule": "weekly:MO",
-    "listed_date": "2026-11-09",
+    "listed_date": "2026-12-14",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -5433,7 +5523,7 @@
     "website": "https://rox.bar/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5464,7 +5554,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -5478,7 +5568,7 @@
     "website": "https://www.oletapasbarlbc.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5509,7 +5599,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": "10:00 PM",
@@ -5559,7 +5649,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -5573,7 +5663,7 @@
     "website": "http://thesilverlakelounge.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5604,7 +5694,7 @@
     "day": "SA",
     "schedule_text": "Weekly, Saturdays",
     "schedule_rule": "weekly:SA",
-    "listed_date": "2026-11-07",
+    "listed_date": "2026-12-19",
     "signup_time": null,
     "start_time": "12:00 PM",
     "end_time": null,
@@ -5618,7 +5708,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5649,7 +5739,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "7:00 PM",
     "end_time": null,
@@ -5663,7 +5753,7 @@
     "website": null,
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -5784,7 +5874,7 @@
     "day": "TU",
     "schedule_text": "Weekly, Tuesdays",
     "schedule_rule": "weekly:TU",
-    "listed_date": "2026-11-10",
+    "listed_date": "2026-12-15",
     "signup_time": null,
     "start_time": "8:00 PM",
     "end_time": null,
@@ -5798,7 +5888,7 @@
     "website": "https://www.roscoeschickenandwaffles.com/",
     "tier": "unconfirmed",
     "checked_date": null,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
@@ -6442,8 +6532,8 @@
     "facebook": null,
     "website": null,
     "tier": "checked",
-    "checked_date": "2026-10-30",
-    "last_seen": "2026-10-30",
+    "checked_date": "2026-12-18",
+    "last_seen": "2026-12-14",
     "times_vary": false,
     "sources": [
      {
