@@ -242,7 +242,7 @@ function renderList(feats) {
     return ad - bd || rank[a.properties.tier] - rank[b.properties.tier];
   });
   $("count").textContent = `${feats.length} open mic${feats.length === 1 ? "" : "s"}${state.city ? " in " + state.city : ""}${state.here ? ", nearest first" : ", soonest first"}`;
-  if (state.city) { const b = document.createElement("button"); b.className = "mini"; b.textContent = " Show all cities"; b.addEventListener("click", () => { state.city = ""; history.replaceState(null, "", location.pathname); render(); }); $("count").append(" ", b); }
+  if (state.city) { const b = document.createElement("button"); b.className = "mini"; b.textContent = " Show all cities"; b.addEventListener("click", () => { state.city = ""; history.replaceState(null, "", location.pathname); track("filter_use", { filter_type: "city", filter_value: "all" }); render(); }); $("count").append(" ", b); }
   rows.innerHTML = sorted.length ? "" : '<p class="empty">No open mics match these filters.</p>';
   for (const f of sorted.slice(0, 400)) {
     const p = f.properties, d = DAY[p._day];
@@ -257,7 +257,7 @@ function renderList(feats) {
       <div class="row">${badge(p)}${p.ages === "all" ? '<span class="tag">All ages</span>' : p.ages && p.ages !== "unknown" ? `<span class="tag">${esc(p.ages)}</span>` : ""}${p.format === "mixed" ? '<span class="tag">Mixed night</span>' : ""}</div>
       <div class="row"><button class="mini" data-act="show">Show on map</button><button class="mini" data-act="confirm">I’ve been, it’s on</button><button class="mini" data-act="still">Something’s wrong</button>${p.page ? `<a class="mini" href="/${esc(p.page)}">Details</a>` : ""}<a class="mini" href="${directions(p)}" target="_blank" rel="noopener">Directions</a>${p.sources && p.sources[0] ? `<a class="mini" href="${esc(p.sources[0].url)}" target="_blank" rel="noopener">Source</a>` : ""}</div>
       <div class="still" hidden></div></div>`;
-    el.querySelector('[data-act="show"]').addEventListener("click", () => select(p.id, true));
+    el.querySelector('[data-act="show"]').addEventListener("click", () => { track("mic_open", { mic_id: p.id, opened_from: "list" }); select(p.id, true); });
     el.querySelector('[data-act="confirm"]').addEventListener("click", () => openForm(p.id, "confirm"));
     el.querySelector('[data-act="still"]').addEventListener("click", () => openForm(p.id));
     rows.appendChild(el);
@@ -336,7 +336,7 @@ async function loadMap() {
       const z = await map.getSource("mics").getClusterExpansionZoom(f.properties.cluster_id);
       map.easeTo({ center: f.geometry.coordinates, zoom: z });
     });
-    map.on("click", "mic", (e) => select(e.features[0].properties.id, false));
+    map.on("click", "mic", (e) => { const id = e.features[0].properties.id; track("mic_open", { mic_id: id, opened_from: "pin" }); select(id, false); });
     for (const l of ["clusters", "mic"]) { map.on("mouseenter", l, () => (map.getCanvas().style.cursor = "pointer")); map.on("mouseleave", l, () => (map.getCanvas().style.cursor = "")); }
     if (state.city || state.county) fitTo(filtered(), 60, state.city ? 13 : 12); else fitTo(all, 40, 11);
     if (state.here) map.flyTo({ center: state.here, zoom: 10 });
@@ -348,16 +348,17 @@ async function loadMap() {
 function buildDays() {
   const box = $("days");
   const mk = (code, label) => { const b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.textContent = label; b.setAttribute("aria-pressed", String(state.day === code));
-    b.addEventListener("click", () => { state.day = code; [...box.children].forEach((c) => c.setAttribute("aria-pressed", "false")); b.setAttribute("aria-pressed", "true"); render(); }); return b; };
+    b.addEventListener("click", () => { state.day = code; [...box.children].forEach((c) => c.setAttribute("aria-pressed", "false")); b.setAttribute("aria-pressed", "true"); track("filter_use", { filter_type: "day", filter_value: code || "all" }); render(); }); return b; };
   box.append(mk(null, "All"), ...["MO", "TU", "WE", "TH", "FR", "SA", "SU"].map((d) => mk(d, DAY[d][0])));
 }
-for (const [id, key] of [["tonight", "tonight"], ["checkedOnly", "checked"], ["allAges", "allAges"]]) {
-  $(id).addEventListener("click", (e) => { state[key] = !state[key]; e.currentTarget.setAttribute("aria-pressed", String(state[key])); render(); });
+for (const [id, key, name] of [["tonight", "tonight", "tonight"], ["checkedOnly", "checked", "checked_only"], ["allAges", "allAges", "all_ages"]]) {
+  $(id).addEventListener("click", (e) => { state[key] = !state[key]; e.currentTarget.setAttribute("aria-pressed", String(state[key])); track("filter_use", { filter_type: name, filter_value: state[key] ? "on" : "off" }); render(); });
 }
-$("county").addEventListener("change", (e) => { state.county = e.target.value; state.city = ""; render(); });
+$("county").addEventListener("change", (e) => { state.county = e.target.value; state.city = ""; track("filter_use", { filter_type: "county", filter_value: state.county || "all" }); render(); });
 $("nearMe").addEventListener("click", (e) => {
   const btn = e.currentTarget;
   if (state.here) { state.here = null; btn.setAttribute("aria-pressed", "false"); render(); return; }
+  track("near_me_click");   // the tap only: the location itself is never sent anywhere
   if (!navigator.geolocation) { alertNote("This browser can't share a location. Pick a county instead."); return; }
   btn.textContent = "Locating…";
   navigator.geolocation.getCurrentPosition((pos) => {
@@ -398,6 +399,7 @@ function openForm(id, mode) {   // mode "confirm" preselects "still running"; th
       <p class="meta">Every change gets checked before it shows on the map. Please don't post anyone's personal details.</p>
     </form>`;
   panel.hidden = false;
+  track("form_open_" + (p ? (confirm ? "confirm" : "report") : "add"), p ? { mic_id: p.id } : {});
   (panel.querySelector("select, input:not([type=hidden])") || $("closePanel")).focus();
   $("closePanel").addEventListener("click", closeForm);
   $("micForm").addEventListener("submit", async (ev) => {
@@ -414,10 +416,13 @@ function openForm(id, mode) {   // mode "confirm" preselects "still running"; th
         const res = await fetch(FORM_ENDPOINT, { method: "POST", body: new URLSearchParams(data), headers: { Accept: "application/json" } });
         const out = await res.json().catch(() => ({}));
         if (!res.ok || out.success === false) throw new Error(res.status);
+        // the final answer decides the type, since someone can open the confirm form and change it
+        const sentType = data.get("mic_id") ? (data.get("problem") === "It's still running (I went recently)" ? "confirm" : "report") : "add";
+        track("form_sent_" + sentType, data.get("mic_id") ? { mic_id: data.get("mic_id") } : {});
         panel.querySelector("form").outerHTML = `<p class="done">Thanks. We'll check it and update the map.</p><button class="btn" type="button" id="closePanel">Close</button>`;
         $("closePanel").addEventListener("click", closeForm); $("closePanel").focus();
         return;
-      } catch (e) { /* fall through to the DM version */ }
+      } catch (e) { track("form_send_failed"); /* fall through to the DM version */ }
     }
     panel.querySelector("form").outerHTML = `<p class="done">Almost there: copy this and send it as a DM to @okayguitarplayer on <a href="https://www.threads.com/@okayguitarplayer" target="_blank" rel="noopener">Threads</a> or <a href="https://www.instagram.com/okayguitarplayer/" target="_blank" rel="noopener">Instagram</a>.</p>
       <textarea readonly id="f-msg" style="width:100%;min-height:120px;font:13px var(--mono)">${esc(msg)}</textarea>
@@ -433,6 +438,9 @@ document.addEventListener("click", (e) => {
   const c = e.target.closest("a[data-confirm]"); if (c) { e.preventDefault(); openForm(c.dataset.confirm, "confirm"); return; }
   const a = e.target.closest("a[data-report]"); if (a) { e.preventDefault(); openForm(a.dataset.report); }
 });
+// GA4: what people do on the map (my-threads-analytics, 2026-12-15). Only ids, filter choices and taps are sent:
+// never a location, and nothing typed into the form.
+function track(name, params) { if (window.gtag) gtag("event", name, params || {}); }
 // GA4: which links send players onward (mark these as key events in GA4 admin)
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a[href]"); if (!a || !window.gtag) return;
