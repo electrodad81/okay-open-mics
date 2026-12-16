@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "region": "Southern California",
  "license": "CC BY 4.0, Okay Open Mics",
  "about": "Recurring open mics with music slots. Times change: check the source before you go.",
@@ -40,6 +40,7 @@
     "checked_date": null,
     "last_seen": "2014-09-29",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://cbubanner.com/2014/09/29/coffee-houses-host-open-mic-nights",
@@ -85,6 +86,7 @@
     "checked_date": null,
     "last_seen": "2024-12-02",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://tockify.com/riversidefoodlab/detail/343/1733202000000",
@@ -140,6 +142,7 @@
     "checked_date": "2026-11-06",
     "last_seen": "2026-11-06",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://allevents.in/riverside/riverside-open-mic-music-series-back-to-the-grind-december-2nd-2026/200030913514139",
@@ -200,6 +203,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=10136",
@@ -245,6 +249,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=10946",
@@ -290,6 +295,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=11004",
@@ -335,6 +341,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=15117",
@@ -380,6 +387,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=15350",
@@ -425,6 +433,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=16467",
@@ -470,6 +479,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=17547",
@@ -515,6 +525,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=17598",
@@ -560,6 +571,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=18668",
@@ -605,6 +617,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19264",
@@ -650,6 +663,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19276",
@@ -695,6 +709,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19278",
@@ -740,6 +755,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19635",
@@ -790,6 +806,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19636",
@@ -835,6 +852,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19637",
@@ -880,6 +898,7 @@
     "checked_date": null,
     "last_seen": "2026-11-07",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19638",
@@ -925,6 +944,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19639",
@@ -970,6 +990,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19640",
@@ -1015,6 +1036,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19641",
@@ -1060,6 +1082,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19642",
@@ -1105,6 +1128,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19766",
@@ -1150,6 +1174,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19842",
@@ -1195,6 +1220,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19843",
@@ -1240,6 +1266,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19851",
@@ -1285,6 +1312,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19852",
@@ -1330,6 +1358,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19853",
@@ -1375,6 +1404,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19854",
@@ -1420,6 +1450,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19855",
@@ -1465,6 +1496,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19858",
@@ -1510,6 +1542,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19861",
@@ -1555,6 +1588,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19862",
@@ -1600,6 +1634,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19863",
@@ -1645,6 +1680,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=19865",
@@ -1690,6 +1726,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20137",
@@ -1735,6 +1772,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20290",
@@ -1780,6 +1818,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20294",
@@ -1825,6 +1864,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20299",
@@ -1870,6 +1910,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20302",
@@ -1915,6 +1956,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20303",
@@ -1960,6 +2002,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20306",
@@ -2005,6 +2048,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20312",
@@ -2050,6 +2094,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20313",
@@ -2058,51 +2103,6 @@
      }
     ],
     "page": "north-hollywood/kulaks-woodshed/"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -117.35226,
-     33.21217
-    ]
-   },
-   "properties": {
-    "id": "badslava-20314",
-    "name": "Open mic at Oceanside Brewing Company",
-    "venue": "Oceanside Brewing Company",
-    "address": "312 Via Del Norte Oceanside CA",
-    "city": "Oceanside",
-    "county": "San Diego",
-    "day": "MO",
-    "schedule_text": "Weekly, Mondays",
-    "schedule_rule": "weekly:MO",
-    "listed_date": "2026-12-14",
-    "signup_time": null,
-    "start_time": "7:00 PM",
-    "end_time": null,
-    "format": null,
-    "slot": null,
-    "backline": null,
-    "ages": "unknown",
-    "cost": "Free",
-    "instagram": null,
-    "facebook": null,
-    "website": null,
-    "tier": "unconfirmed",
-    "checked_date": null,
-    "last_seen": "2026-12-14",
-    "times_vary": false,
-    "sources": [
-     {
-      "url": "https://badslava.com/details.php?id=20314",
-      "date": null,
-      "label": "badslava.com"
-     }
-    ],
-    "page": "san-diego-county/oceanside-brewing-company/"
    }
   },
   {
@@ -2140,6 +2140,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20317",
@@ -2185,6 +2186,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20321",
@@ -2211,26 +2213,32 @@
     "address": "1903 S Coast Hwy Oceanside CA",
     "city": "Oceanside",
     "county": "San Diego",
-    "day": "TH",
-    "schedule_text": "Weekly, Thursdays",
-    "schedule_rule": "weekly:TH",
+    "day": "WE",
+    "schedule_text": "Weekly, Wednesdays",
+    "schedule_rule": "weekly:WE",
     "listed_date": "2026-12-17",
-    "signup_time": null,
-    "start_time": "8:00 PM",
-    "end_time": null,
+    "signup_time": "6:00 PM",
+    "start_time": "7:00 PM",
+    "end_time": "11:00 PM",
     "format": null,
     "slot": null,
-    "backline": null,
+    "backline": "Amps and drums provided",
     "ages": "unknown",
     "cost": "Free",
     "instagram": "https://www.instagram.com/pourhouseoceanside/",
     "facebook": null,
     "website": "http://www.pourhouseoceanside.com/",
-    "tier": "unconfirmed",
-    "checked_date": null,
-    "last_seen": "2026-12-14",
+    "tier": "checked",
+    "checked_date": "2026-12-09",
+    "last_seen": "2026-12-09",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
+     {
+      "url": "https://www.pourhouseoceanside.com/events",
+      "date": "2026-12-09",
+      "label": "pourhouseoceanside.com"
+     },
      {
       "url": "https://badslava.com/details.php?id=20322",
       "date": null,
@@ -2275,6 +2283,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20323",
@@ -2320,6 +2329,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20329",
@@ -2365,6 +2375,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=20330",
@@ -2410,6 +2421,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=2258",
@@ -2455,6 +2467,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=2531",
@@ -2500,6 +2513,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=27755",
@@ -2545,6 +2559,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=27758",
@@ -2590,6 +2605,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=27760",
@@ -2635,6 +2651,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=27765",
@@ -2680,6 +2697,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=27767",
@@ -2725,6 +2743,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=27769",
@@ -2770,6 +2789,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=28200",
@@ -2815,6 +2835,7 @@
     "checked_date": null,
     "last_seen": "2026-11-07",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=30484",
@@ -2860,6 +2881,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=30532",
@@ -2905,6 +2927,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31046",
@@ -2950,6 +2973,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31311",
@@ -2995,6 +3019,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31337",
@@ -3040,6 +3065,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31653",
@@ -3085,6 +3111,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31719",
@@ -3130,6 +3157,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31811",
@@ -3175,6 +3203,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31923",
@@ -3220,6 +3249,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31987",
@@ -3265,6 +3295,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31993",
@@ -3310,6 +3341,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=32171",
@@ -3355,6 +3387,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=32236",
@@ -3400,6 +3433,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=32273",
@@ -3445,6 +3479,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=32753",
@@ -3490,6 +3525,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=3323",
@@ -3535,6 +3571,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=3328",
@@ -3580,6 +3617,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=33326",
@@ -3625,6 +3663,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=33872",
@@ -3670,6 +3709,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=34363",
@@ -3715,6 +3755,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=34484",
@@ -3765,6 +3806,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=34635",
@@ -3810,6 +3852,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=34950",
@@ -3855,6 +3898,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=35019",
@@ -3900,6 +3944,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=35088",
@@ -3945,6 +3990,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=35306",
@@ -3990,6 +4036,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=35553",
@@ -4035,6 +4082,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=35783",
@@ -4080,6 +4128,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=36225",
@@ -4125,6 +4174,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=36499",
@@ -4170,6 +4220,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=36774",
@@ -4215,6 +4266,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=36851",
@@ -4260,6 +4312,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=36859",
@@ -4305,6 +4358,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37039",
@@ -4350,6 +4404,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37113",
@@ -4395,6 +4450,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37221",
@@ -4440,6 +4496,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37435",
@@ -4485,6 +4542,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37623",
@@ -4530,6 +4588,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37705",
@@ -4575,6 +4634,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37905",
@@ -4620,6 +4680,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=37987",
@@ -4670,6 +4731,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38113",
@@ -4715,6 +4777,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38170",
@@ -4760,6 +4823,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38359",
@@ -4805,6 +4869,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38406",
@@ -4850,6 +4915,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38412",
@@ -4895,6 +4961,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38447",
@@ -4940,6 +5007,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38670",
@@ -4985,6 +5053,7 @@
     "checked_date": null,
     "last_seen": "2026-11-07",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=38681",
@@ -5030,6 +5099,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=4247",
@@ -5075,6 +5145,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=4264",
@@ -5120,6 +5191,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=4315",
@@ -5165,6 +5237,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=47408",
@@ -5210,6 +5283,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=48570",
@@ -5255,6 +5329,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=5292",
@@ -5300,6 +5375,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=5298",
@@ -5345,6 +5421,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=5302",
@@ -5390,6 +5467,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=5309",
@@ -5435,6 +5513,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=5314",
@@ -5480,6 +5559,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=68280",
@@ -5525,6 +5605,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=7357",
@@ -5570,6 +5651,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=7360",
@@ -5615,6 +5697,7 @@
     "checked_date": "2026-11-25",
     "last_seen": "2026-11-25",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://www.mysticwaterkavabar.com/events",
@@ -5665,6 +5748,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=8125",
@@ -5710,6 +5794,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=8721",
@@ -5755,6 +5840,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=8873",
@@ -5800,6 +5886,7 @@
     "checked_date": null,
     "last_seen": "2026-11-07",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=9294",
@@ -5845,6 +5932,7 @@
     "checked_date": null,
     "last_seen": "2026-11-07",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=9425",
@@ -5890,6 +5978,7 @@
     "checked_date": null,
     "last_seen": "2026-12-14",
     "times_vary": false,
+    "seen_kind": "directory",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=9968",
@@ -5935,6 +6024,7 @@
     "checked_date": null,
     "last_seen": null,
     "times_vary": true,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://losangelesliterature.com/literary-venues/open-mics/",
@@ -5985,6 +6075,7 @@
     "checked_date": null,
     "last_seen": null,
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://losangelesliterature.com/literary-venues/open-mics/",
@@ -6030,6 +6121,7 @@
     "checked_date": null,
     "last_seen": "2026-06-19",
     "times_vary": true,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://www.championnewspapers.com/community_news/article_271ec0c7-70c8-4d9b-b4a0-db51fb647ff5.html",
@@ -6095,6 +6187,7 @@
     "checked_date": null,
     "last_seen": null,
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=31241",
@@ -6145,6 +6238,7 @@
     "checked_date": null,
     "last_seen": "2014-09-29",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://cbubanner.com/2014/09/29/coffee-houses-host-open-mic-nights",
@@ -6190,6 +6284,7 @@
     "checked_date": null,
     "last_seen": null,
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=5202",
@@ -6235,6 +6330,7 @@
     "checked_date": null,
     "last_seen": null,
     "times_vary": true,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://openmikes.org/listings/southcoastaqmdbuilding",
@@ -6285,6 +6381,7 @@
     "checked_date": "2026-10-25",
     "last_seen": "2026-10-25",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://www.folkmusiccenter.com/events",
@@ -6335,6 +6432,7 @@
     "checked_date": null,
     "last_seen": "2020-03-10",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=8355",
@@ -6390,6 +6488,7 @@
     "checked_date": "2026-11-06",
     "last_seen": "2026-11-06",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://allevents.in/riverside/deep-cuts-friendsgiving-open-mic-and-artist-spotlight-feat-alpha-nancy/100002004498281319",
@@ -6435,6 +6534,7 @@
     "checked_date": "2026-11-06",
     "last_seen": "2026-11-06",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://www.facebook.com/events/4550968705163405/",
@@ -6485,6 +6585,7 @@
     "checked_date": null,
     "last_seen": null,
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://badslava.com/details.php?id=5285",
@@ -6533,8 +6634,9 @@
     "website": null,
     "tier": "checked",
     "checked_date": "2026-12-18",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://rotnorco.rockstarsoftomorrow.com/open-mic-night",
@@ -6580,6 +6682,7 @@
     "checked_date": null,
     "last_seen": null,
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://rotriverside.rockstarsoftomorrow.com/open-mic-night",
@@ -6625,6 +6728,7 @@
     "checked_date": null,
     "last_seen": "2026-06-26",
     "times_vary": false,
+    "seen_kind": "post",
     "sources": [
      {
       "url": "https://www.eventbrite.com/e/open-mic-night-at-wine-now-tickets-1987378324066",

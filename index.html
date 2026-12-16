@@ -108,7 +108,7 @@ footer { border-top: 3px solid var(--rule); padding: 8px max(16px, env(safe-area
     <h1>Okay <mark>open mics</mark></h1>
     <p class="sub">Open mics with music slots across Southern California. Solid pins have a venue or host post from the last 60 days. Hollow pins are leads. Check the source before you go. <span id="checked"></span></p>
     <div class="actions">
-      <button class="btn" type="button" id="submitBtn">Suggest a mic</button>
+      <button class="btn" type="button" id="submitBtn">Add a missing mic</button>
       <a class="btn" id="email" href="https://okay-guitar-player.kit.com/b95bfe4607?utm_source=open-mic-map&amp;utm_medium=map&amp;utm_campaign=open-mic-list&amp;utm_content=email-link" target="_blank" rel="noopener">Get the list by email each month</a>
       <a class="btn solid" id="support" href="https://okayguitarplayer.com/supporters/pricing?utm_source=open-mic-map&amp;utm_medium=web&amp;utm_campaign=open-mic-map&amp;utm_content=open-mic-map" target="_blank" rel="noopener">Help keep this map going</a>
     </div>
@@ -205,7 +205,7 @@ function badge(p) {
   if (p.tier === "checked") return `<span class="tag tier-checked">Checked ${esc(shortDate(p.checked_date))}</span>`;
   if (p.tier === "may_have_stopped") return `<span class="tag tier-may_have_stopped">May have stopped</span>`;
   if (p.tier === "players") return `<span class="tag">Players confirmed</span>`;
-  return `<span class="tag tier-unconfirmed">Not checked yet</span>${p.last_seen ? ` <span class="meta">listed as of ${esc(shortDate(p.last_seen) + (p.last_seen.slice(0, 4) !== String(from.getFullYear()) ? ", " + p.last_seen.slice(0, 4) : ""))}</span>` : ""}`;
+  return `<span class="tag tier-unconfirmed">Not checked yet</span>${p.last_seen ? ` <span class="meta">${p.seen_kind === "directory" ? "directory copied" : "last seen"} ${esc(shortDate(p.last_seen) + (p.last_seen.slice(0, 4) !== String(from.getFullYear()) ? ", " + p.last_seen.slice(0, 4) : ""))}</span>` : ""}`;
 }
 // One clean line: "Weekly, Saturdays · 6:00 PM · Free", or "Times vary. Check the source."
 function line(p) {
@@ -255,9 +255,10 @@ function renderList(feats) {
       <div class="meta">${esc(p.venue)}${p.city ? ", " + esc(p.city) : ""} · ${esc(p.county || "")}${state.here ? ` · ${(p._km * 0.621).toFixed(1)} mi` : ""}</div>
       <div class="meta">${esc(line(p))}</div>
       <div class="row">${badge(p)}${p.ages === "all" ? '<span class="tag">All ages</span>' : p.ages && p.ages !== "unknown" ? `<span class="tag">${esc(p.ages)}</span>` : ""}${p.format === "mixed" ? '<span class="tag">Mixed night</span>' : ""}</div>
-      <div class="row"><button class="mini" data-act="show">Show on map</button><button class="mini" data-act="still">Report a problem</button>${p.page ? `<a class="mini" href="/${esc(p.page)}">Details</a>` : ""}<a class="mini" href="${directions(p)}" target="_blank" rel="noopener">Directions</a>${p.sources && p.sources[0] ? `<a class="mini" href="${esc(p.sources[0].url)}" target="_blank" rel="noopener">Source</a>` : ""}</div>
+      <div class="row"><button class="mini" data-act="show">Show on map</button><button class="mini" data-act="confirm">I’ve been, it’s on</button><button class="mini" data-act="still">Something’s wrong</button>${p.page ? `<a class="mini" href="/${esc(p.page)}">Details</a>` : ""}<a class="mini" href="${directions(p)}" target="_blank" rel="noopener">Directions</a>${p.sources && p.sources[0] ? `<a class="mini" href="${esc(p.sources[0].url)}" target="_blank" rel="noopener">Source</a>` : ""}</div>
       <div class="still" hidden></div></div>`;
     el.querySelector('[data-act="show"]').addEventListener("click", () => select(p.id, true));
+    el.querySelector('[data-act="confirm"]').addEventListener("click", () => openForm(p.id, "confirm"));
     el.querySelector('[data-act="still"]').addEventListener("click", () => openForm(p.id));
     rows.appendChild(el);
   }
@@ -281,7 +282,7 @@ function select(id, fly) {
     `<b>${p.page ? `<a href="/${esc(p.page)}">${esc(p.name)}</a>` : esc(p.name)}</b><br>${esc(p.venue)}${p.address ? "<br>" + esc(p.address) : ""}<br>${esc(line(p))}
      ${p.signup_time && !p.times_vary ? "<br>Sign-up " + esc(p.signup_time) : ""}${p.slot ? "<br>Slot: " + esc(p.slot) : ""}
      <br>${badge(p)}
-     <br>${sourcesHTML(p)}${p.instagram ? ` · <a href="${esc(p.instagram)}" target="_blank" rel="noopener">Instagram</a>` : ""} · <a href="${directions(p)}" target="_blank" rel="noopener">Directions</a> · <a href="?report=${encodeURIComponent(p.id)}" data-report="${esc(p.id)}">Report a problem</a>`).addTo(map);
+     <br>${sourcesHTML(p)}${p.instagram ? ` · <a href="${esc(p.instagram)}" target="_blank" rel="noopener">Instagram</a>` : ""} · <a href="${directions(p)}" target="_blank" rel="noopener">Directions</a> · <a href="?confirm=${encodeURIComponent(p.id)}" data-confirm="${esc(p.id)}">I’ve been, it’s on</a> · <a href="?report=${encodeURIComponent(p.id)}" data-report="${esc(p.id)}">Something’s wrong</a>`).addTo(map);
 }
 
 function render() {
@@ -304,6 +305,7 @@ async function boot() {
   buildDays(); render();
   if (params.get("mic")) select(params.get("mic"), true);
   if (params.get("report")) openForm(params.get("report") === "new" ? null : params.get("report"));
+  else if (params.get("confirm")) openForm(params.get("confirm"), "confirm");
   const later = window.requestIdleCallback || ((fn) => setTimeout(fn, 200));
   later(loadMap, { timeout: 1500 });
 }
@@ -372,21 +374,23 @@ function alertNote(msg) { $("count").textContent = msg; }
 const FORM_ENDPOINT = "https://api.web3forms.com/submit";
 const FORM_KEY = "3ce3cce5-a24c-4a7b-b14d-b26a197211e0";
 let lastFocus = null;
-function openForm(id) {
+function openForm(id, mode) {   // mode "confirm" preselects "still running"; the email subject stays "Open mic report: ..." so the Gmail filter keeps forwarding
   lastFocus = document.activeElement;
   const f = id ? all.find((x) => x.properties.id === id) : null, p = f ? f.properties : null;
   const panel = $("panel");
-  panel.innerHTML = `<h2 id="panelTitle">${p ? "Report a problem" : "Suggest an open mic"}</h2>
+  const confirm = p && mode === "confirm";
+  panel.innerHTML = `<h2 id="panelTitle">${p ? (confirm ? "I’ve been, it’s on" : "Something’s wrong") : "Add a missing mic"}</h2>
     <form id="micForm">
       ${p ? `<p><b>${esc(p.name)}</b><br>${esc(p.venue)}${p.address ? ", " + esc(p.address) : ""}<br>${esc(line(p))}</p>
       <input type="hidden" name="mic_id" value="${esc(p.id)}"><input type="hidden" name="mic_name" value="${esc(p.name)}">
-      <label for="f-what">What's wrong?</label>
+      <label for="f-what">${confirm ? "What did you see?" : "What's wrong?"}</label>
       <select id="f-what" name="problem" required><option value="">Choose one</option><option>It stopped or the venue closed</option><option>Wrong night or time</option>
-        <option>It's not a music night (comedy, poetry, karaoke)</option><option>It's still running (I went recently)</option><option>Something else</option></select>`
-      : `<input type="hidden" name="problem" value="New mic">
+        <option>It's not a music night (comedy, poetry, karaoke)</option><option${confirm ? " selected" : ""}>It's still running (I went recently)</option><option>Something else</option></select>`
+      : `<p class="meta">Already on the map? Open its listing and tap “I’ve been, it’s on”.</p>
+      <input type="hidden" name="problem" value="New mic">
       <label for="f-venue">Venue name and city</label><input id="f-venue" name="venue" required autocomplete="off">
       <label for="f-when">Night and how often</label><input id="f-when" name="when" placeholder="Every Tuesday, 1st and 3rd Sundays">`}
-      <label for="f-details">Details</label><textarea id="f-details" name="details" placeholder="${p ? "What you saw, and when" : "Sign-up and start times, cost, all ages or 21+"}"></textarea>
+      <label for="f-details">Details</label><textarea id="f-details" name="details" placeholder="${p ? (confirm ? "When you went, and anything new: night, time, sign-up" : "What you saw, and when") : "Sign-up and start times, cost, all ages or 21+"}"></textarea>
       <label for="f-link">A link where the venue or host posts about it (optional)</label><input id="f-link" name="link" type="url" placeholder="https://">
       <label for="f-contact">Your handle or email, if you'd like a reply (optional)</label><input id="f-contact" name="contact" autocomplete="off">
       <input class="hp" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -401,7 +405,7 @@ function openForm(id) {
     const data = new FormData(ev.currentTarget);
     if (data.get("website_hp")) return;
     data.delete("website_hp"); data.set("page", location.href);
-    if (window.gtag) gtag("event", "map_form_submit", { form_type: data.get("mic_id") ? "report" : "suggest" });
+    if (window.gtag) gtag("event", "map_form_submit", { form_type: data.get("mic_id") ? (data.get("problem") === "It's still running (I went recently)" ? "confirm" : "report") : "suggest" });
     const msg = [...data.entries()].filter(([k, v]) => v && k !== "page").map(([k, v]) => `${k.replace("_", " ")}: ${v}`).join("\n");
     if (FORM_ENDPOINT && FORM_KEY) {
       try {
@@ -425,13 +429,16 @@ function openForm(id) {
 }
 function closeForm() { $("panel").hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); else $("submitBtn").focus(); }
 $("submitBtn").addEventListener("click", () => openForm(null));
-document.addEventListener("click", (e) => { const a = e.target.closest("a[data-report]"); if (a) { e.preventDefault(); openForm(a.dataset.report); } });
+document.addEventListener("click", (e) => {
+  const c = e.target.closest("a[data-confirm]"); if (c) { e.preventDefault(); openForm(c.dataset.confirm, "confirm"); return; }
+  const a = e.target.closest("a[data-report]"); if (a) { e.preventDefault(); openForm(a.dataset.report); }
+});
 // GA4: which links send players onward (mark these as key events in GA4 admin)
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a[href]"); if (!a || !window.gtag) return;
   const h = a.href, ev = /google\.com\/maps/.test(h) ? "directions_click" : /kit\.com/.test(h) ? "email_signup_click"
     : /supporters\/pricing/.test(h) ? "support_click" : /okayguitarplayer\.com\/?(\?|$)/.test(h) ? "shop_click"
-    : (a.textContent.trim() === "Source" || a.closest(".maplibregl-popup-content")) && !/okayguitarplayer|report=/.test(h) ? "source_click" : null;
+    : (a.textContent.trim() === "Source" || a.closest(".maplibregl-popup-content")) && !/okayguitarplayer|report=|confirm=/.test(h) ? "source_click" : null;
   if (ev) gtag("event", ev, { link_url: h });
 });
 boot();
