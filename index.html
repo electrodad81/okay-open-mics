@@ -16,8 +16,7 @@
 <!--ANALYTICS--><script async src="https://www.googletagmanager.com/gtag/js?id=G-0T2VZV0BQT"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0T2VZV0BQT');</script><!--/ANALYTICS-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@500;700&display=swap">
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.16.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@500;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@500;700&display=swap"></noscript>
 <style>
 /* A photocopied zine: black ink on white, one highlighter for interface state. List left, map right; on phones the
    map sits on top and the list is the full, keyboard-usable version of the map. Day colors: Okabe-Ito. */
@@ -350,7 +349,13 @@ async function boot() {
 }
 
 async function loadMap() {
-  maplibregl = await import("https://unpkg.com/maplibre-gl@6.16.0/dist/maplibre-gl.mjs");
+  // MapLibre 6.16.0, a checked copy on our own site (2026-12-17): the page no longer waits on unpkg, and its
+  // stylesheet loads here, with the map, so the list never waits for it.
+  const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "/vendor/maplibre-gl-6.16.0/maplibre-gl.css";
+  const cssReady = new Promise((ok) => { css.onload = css.onerror = ok; }); document.head.appendChild(css);
+  maplibregl = await import("/vendor/maplibre-gl-6.16.0/maplibre-gl.js");   // .js, not .mjs: every server labels .js
+  if (maplibregl.setWorkerUrl) maplibregl.setWorkerUrl("/vendor/maplibre-gl-6.16.0/maplibre-gl-worker.js");  // its default looks for .mjs
+  await cssReady;
   region = await fetch("region.geojson").then((r) => r.json()).catch(() => null);
   map = new maplibregl.Map({ container: "map", style: "https://tiles.openfreemap.org/styles/positron", center: [-117.6, 33.95], zoom: 7.4, attributionControl: { compact: true } });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");

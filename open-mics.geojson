@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "region": "Southern California",
  "license": "CC BY 4.0, Okay Open Mics",
  "about": "Recurring open mics with music slots. Times change: check the source before you go.",
@@ -6775,7 +6775,7 @@
     "website": null,
     "tier": "checked",
     "checked_date": "2026-12-18",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "times_vary": false,
     "season": null,
     "seen_kind": "post",
