@@ -167,30 +167,45 @@ function todayPT() {
   const [y, m, d] = p.split("-").map(Number);
   return new Date(y, m - 1, d);
 }
+// Seasonal mics carry season {from, to} (months 1-12): no date outside it is ever shown, and a date in a season that
+// hasn't started yet is marked approximate ("?") until the organizer posts it.
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+function inSeason(season, d) { if (!season) return true; const m = d.getMonth() + 1; return season.from <= season.to ? m >= season.from && m <= season.to : m >= season.from || m <= season.to; }
+function seasonNote(p) {
+  if (!p.season) return "";
+  const [kind, spec] = (p.schedule_rule || "").split(":"), ord = { 1: "first", 2: "second", 3: "third", 4: "fourth", LAST: "last" }[(spec || "").slice(0, -2)];
+  const day = { SU: "Sunday", MO: "Monday", TU: "Tuesday", WE: "Wednesday", TH: "Thursday", FR: "Friday", SA: "Saturday" }[(spec || "").slice(-2)];
+  const when = kind === "monthly" && ord && day ? `${ord} ${day}s` : kind === "weekly" && day ? `${day}s` : "";
+  return `Runs ${MONTHS[p.season.from - 1]} to ${MONTHS[p.season.to - 1]}${when ? ", " + when : ""}.${inSeason(p.season, from) ? "" : " Between seasons now."} Check the calendar on their website before you go.`;
+}
+const FORMAT_NOTE = { mixed_arts: "Mixed arts: poetry, spoken word and more. Ask about music." };
 // Rules: weekly:WE, biweekly:WE, monthly:1TU, monthly:1,3TU, monthly:LASTSU, irregular (falls back to listed_date)
-function nextDate(rule, listed, from) {
+function nextDate(rule, listed, from, season) {
   const [kind, spec] = (rule || "").split(":");
+  const offSeason = !inSeason(season, from);
   if (kind === "weekly" || kind === "biweekly") {
     const dow = DAYS.indexOf(spec);
-    if (dow >= 0) { const d = new Date(from); d.setDate(d.getDate() + ((dow - d.getDay() + 7) % 7)); return { date: d, approx: kind === "biweekly" }; }
+    if (dow >= 0) { const d = new Date(from); d.setDate(d.getDate() + ((dow - d.getDay() + 7) % 7)); for (let i = 0; i < 60 && !inSeason(season, d); i++) d.setDate(d.getDate() + 7); return { date: d, approx: kind === "biweekly" || offSeason }; }
   }
   if (kind === "monthly") {
     const m = (spec || "").match(/^((?:LAST|[1-5])(?:,(?:LAST|[1-5]))*)([A-Z]{2})$/);
     if (m) {
       const dow = DAYS.indexOf(m[2]), ords = m[1].split(",");
-      for (let k = 0; k < 3; k++) {
+      for (let k = 0; k < 14; k++) {
         const y = from.getFullYear(), mo = from.getMonth() + k, cands = [];
+        if (!inSeason(season, new Date(y, mo, 1))) continue;
+        if (!season && k >= 3) break;
         for (const o of ords) {
           let d;
           if (o === "LAST") { d = new Date(y, mo + 1, 0); while (d.getDay() !== dow) d.setDate(d.getDate() - 1); }
           else { d = new Date(y, mo, 1); while (d.getDay() !== dow) d.setDate(d.getDate() + 1); d.setDate(d.getDate() + 7 * (Number(o) - 1)); if (d.getMonth() !== new Date(y, mo, 1).getMonth()) continue; }
           if (d >= from) cands.push(d);
         }
-        if (cands.length) return { date: cands.sort((a, b) => a - b)[0], approx: false };
+        if (cands.length) return { date: cands.sort((a, b) => a - b)[0], approx: offSeason };
       }
     }
   }
-  if (listed) { const [y, m, d] = listed.split("-").map(Number); const ld = new Date(y, m - 1, d); if (ld >= from) return { date: ld, approx: true }; }
+  if (listed) { const [y, m, d] = listed.split("-").map(Number); const ld = new Date(y, m - 1, d); if (ld >= from && inSeason(season, ld)) return { date: ld, approx: true }; }
   return null;
 }
 const dayOf = (p) => { if (DAY[p.day]) return p.day; const r = p.schedule_rule || ""; const s = r.includes(":") ? r.split(":")[1].slice(-2) : null; return DAY[s] ? s : null; };
@@ -253,8 +268,8 @@ function renderList(feats) {
     el.innerHTML = `<div class="when" style="border-color:${d ? d[2] : "var(--ink)"}"><b style="background:${d ? d[2] : "var(--ink)"};color:${d ? d[3] : "#fff"}">${d ? d[0] : "?"}</b>${n ? `<span>${n.date.getDate()}</span><small>${n.date.toLocaleString("en-US", { month: "short" })}${n.approx ? "?" : ""}</small>` : "<span>?</span><small>varies</small>"}</div>
       <div><div class="name">${p.page ? `<a href="/${esc(p.page)}">${esc(p.name)}</a>` : esc(p.name)}</div>
       <div class="meta">${esc(p.venue)}${p.city ? ", " + esc(p.city) : ""} · ${esc(p.county || "")}${state.here ? ` · ${(p._km * 0.621).toFixed(1)} mi` : ""}</div>
-      <div class="meta">${esc(line(p))}</div>
-      <div class="row">${badge(p)}${p.ages === "all" ? '<span class="tag">All ages</span>' : p.ages && p.ages !== "unknown" ? `<span class="tag">${esc(p.ages)}</span>` : ""}${p.format === "mixed" ? '<span class="tag">Mixed night</span>' : ""}</div>
+      <div class="meta">${esc(line(p))}</div>${p.season ? `<div class="meta">${esc(seasonNote(p))}${p.website ? ` <a href="${esc(p.website)}" target="_blank" rel="noopener">Their calendar</a>` : ""}</div>` : ""}${FORMAT_NOTE[p.format] ? `<div class="meta">${esc(FORMAT_NOTE[p.format])}</div>` : ""}
+      <div class="row">${badge(p)}${p.ages === "all" ? '<span class="tag">All ages</span>' : p.ages && p.ages !== "unknown" ? `<span class="tag">${esc(p.ages)}</span>` : ""}${p.format === "mixed" ? '<span class="tag">Mixed night</span>' : p.format === "mixed_arts" ? '<span class="tag">Mixed arts</span>' : ""}${p.season ? '<span class="tag">Seasonal</span>' : ""}</div>
       <div class="row"><button class="mini" data-act="show">Show on map</button><button class="mini" data-act="confirm">I’ve been, it’s on</button><button class="mini" data-act="still">Something’s wrong</button>${p.page ? `<a class="mini" href="/${esc(p.page)}">Details</a>` : ""}<a class="mini" href="${directions(p)}" target="_blank" rel="noopener">Directions</a>${p.sources && p.sources[0] ? `<a class="mini" href="${esc(p.sources[0].url)}" target="_blank" rel="noopener">Source</a>` : ""}</div>
       <div class="still" hidden></div></div>`;
     el.querySelector('[data-act="show"]').addEventListener("click", () => { track("mic_open", { mic_id: p.id, opened_from: "list" }); select(p.id, true); });
@@ -280,7 +295,7 @@ function select(id, fly) {
   const p = f.properties;
   new maplibregl.Popup({ offset: 14, maxWidth: "290px" }).setLngLat(f.geometry.coordinates).setHTML(
     `<b>${p.page ? `<a href="/${esc(p.page)}">${esc(p.name)}</a>` : esc(p.name)}</b><br>${esc(p.venue)}${p.address ? "<br>" + esc(p.address) : ""}<br>${esc(line(p))}
-     ${p.signup_time && !p.times_vary ? "<br>Sign-up " + esc(p.signup_time) : ""}${p.slot ? "<br>Slot: " + esc(p.slot) : ""}
+     ${p.signup_time && !p.times_vary ? "<br>Sign-up " + esc(p.signup_time) : ""}${p.slot ? "<br>Slot: " + esc(p.slot) : ""}${p.season ? "<br>" + esc(seasonNote(p)) : ""}${FORMAT_NOTE[p.format] ? "<br>" + esc(FORMAT_NOTE[p.format]) : ""}
      <br>${badge(p)}
      <br>${sourcesHTML(p)}${p.instagram ? ` · <a href="${esc(p.instagram)}" target="_blank" rel="noopener">Instagram</a>` : ""} · <a href="${directions(p)}" target="_blank" rel="noopener">Directions</a> · <a href="?confirm=${encodeURIComponent(p.id)}" data-confirm="${esc(p.id)}">I’ve been, it’s on</a> · <a href="?report=${encodeURIComponent(p.id)}" data-report="${esc(p.id)}">Something’s wrong</a>`).addTo(map);
 }
@@ -296,7 +311,7 @@ let region = null;
 async function boot() {
   const mics = await fetch("open-mics.geojson", { cache: "no-cache" }).then((r) => r.json());
   all = mics.features;
-  for (const f of all) { const p = f.properties; p._day = dayOf(p); p._next = nextDate(p.schedule_rule, p.listed_date, from); }
+  for (const f of all) { const p = f.properties; p._day = dayOf(p); p._next = nextDate(p.schedule_rule, p.listed_date, from, p.season); }
   if (mics.generated) $("checked").textContent = `List updated ${mics.generated}.`;
   const counties = [...new Set(all.map((f) => f.properties.county).filter(Boolean))].sort();
   for (const c of counties) $("county").insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`);
@@ -445,7 +460,7 @@ function track(name, params) { if (window.gtag) gtag("event", name, params || {}
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a[href]"); if (!a || !window.gtag) return;
   const h = a.href, ev = /google\.com\/maps/.test(h) ? "directions_click" : /kit\.com/.test(h) ? "email_signup_click"
-    : /supporters\/pricing/.test(h) ? "support_click" : /okayguitarplayer\.com\/?(\?|$)/.test(h) ? "shop_click"
+    : /supporters\/pricing/.test(h) ? "support_click" : /^(www\.)?okayguitarplayer\.com$/.test(a.hostname) && a.pathname === "/" ? "shop_click"
     : (a.textContent.trim() === "Source" || a.closest(".maplibregl-popup-content")) && !/okayguitarplayer|report=|confirm=/.test(h) ? "source_click" : null;
   if (ev) gtag("event", ev, { link_url: h });
 });
